@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine.UI;
 using System.Collections;
 
+
 public class FPSAimController : MonoBehaviour
 {
     [Header("Mouse Look")]
